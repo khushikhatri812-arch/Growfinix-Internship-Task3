@@ -1,3 +1,6 @@
+<img width="960" height="504" alt="Screenshot 2026-07-18 012033" src="https://github.com/user-attachments/assets/7035b313-0c14-4341-8f02-d85cb60ce57d" />
+<img width="960" height="504" alt="Screenshot 2026-07-18 012014" src="https://github.com/user-attachments/assets/82e5b7c5-40f6-43bf-a5de-0d60481d4c4d" />
+
 # Network-Vulnerability-Scanning
 A comprehensive network vulnerability scanning and analysis project using *Nmap* and *Nessus*. This project was developed to identify security weaknesses, out-of-date software, and misconfigurations in a controlled staging environment, ultimately delivering a prioritized patch list.
 ---
